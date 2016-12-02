@@ -19,7 +19,7 @@ Below is an example of a basic custom usage:
     if ($this->settings['image']) {
       // Manual Crop - requires build_id
       if (!isset($form['#build_id'])) {
-        $form['#build_id'] = 'form-' . drupal_random_key();
+        $form['#build_id'] = 'form-' . backdrop_random_key();
       }
       
       $file = file_load($this->settings['image']);
