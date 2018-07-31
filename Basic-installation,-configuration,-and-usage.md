@@ -1,4 +1,4 @@
-##Installation
+## Installation
 
  - Start by downloading and installing the Libraries module.
  - Next download and extract the imagesLoaded plugin, rename the extracted folder to
@@ -10,7 +10,7 @@ now be located at `libraries/jquery.imgareaselect/jquery.imgareaselect.dev.js`.
  - Install this module using the official 
   [Backdrop CMS instructions](https://backdropcms.org/guide/modules)
 
-##Configuration and Usage
+## Configuration and Usage
 
 After installing the module you need to configure your image styles before you
 can start cropping. Go to `Administration » Configuration » Media » Image styles`
