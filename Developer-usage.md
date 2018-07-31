@@ -1,4 +1,4 @@
-##Adding crop functionality using the Form API
+## Adding crop functionality using the Form API
 
 Per [Matthijs](https://www.drupal.org/node/2207135#comment-8615405), it is possible to also apply a crop button to images you add to custom forms using the Form API.
 
